@@ -9,7 +9,14 @@ import AddStudent from './pages/Teacher/AddStudent'
 import AddSubject from './pages/Teacher/AddSubject'
 import EvaluateExam from './pages/Teacher/EvaluateExam'
 import Notification from './pages/Teacher/Notification'
-
+import ControllerLayout from './pages/Examcontroller/ControllerLayout'
+import ControllerDashboard from './pages/Examcontroller/ControllerDashboard'
+import CreateExam from './pages/Examcontroller/CreateExam'
+import ManageTeacher from './pages/Examcontroller/ManageTeacher'
+import AddDepartment from './pages/Examcontroller/AddDepartment'
+import ContollerNotification from './pages/Examcontroller/ContollerNotification'
+import ManageResults from './pages/Examcontroller/ManageResults'
+import ViewReportAndStatus from './pages/Examcontroller/ViewReportAndStatus'
 const App = () => {
   return (
     <div>
@@ -24,7 +31,18 @@ const App = () => {
             <Route path='eveluate' element={<EvaluateExam/>}/>
             <Route path='notification' element={<Notification/>}/>
          </Route>
+
+          <Route path="/controller" element={<ControllerLayout />}>
+          <Route index element={<ControllerDashboard />} />
+          <Route path="create-exam" element={<CreateExam />} />
+          <Route path="manage-teacher" element={<ManageTeacher />} />
+          <Route path="add-department" element={<AddDepartment />} />
+          <Route path="controllernotification" element={<ContollerNotification/>} />
+          <Route path="resultsmanage-" element={<ManageResults />} />
+          <Route path="reports" element={<ViewReportAndStatus />} />
+        </Route>
         </Routes>
+        
       <Footer/>
     </div>
   )
