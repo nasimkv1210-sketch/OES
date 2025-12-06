@@ -24,7 +24,7 @@ const TeacherSidebar = () => {
             <p className='hidden md:inline-block'>Add Subject</p>
         </NavLink>
 
-        <NavLink  to='/teacher/eveluate' className={({isActive})=> `flex items-center gap-3 py-3.5 px-3 md:px-9 md:min-w-64 cursor-pointer ${isActive && "bg-cyan-800 border-r-4 border-primary"}`}>
+        <NavLink  to='/teacher/evaluate' className={({isActive})=> `flex items-center gap-3 py-3.5 px-3 md:px-9 md:min-w-64 cursor-pointer ${isActive && "bg-cyan-800 border-r-4 border-primary"}`}>
             <PiExam/>
             <p className='hidden md:inline-block'>Evaluate Exam</p>
         </NavLink>

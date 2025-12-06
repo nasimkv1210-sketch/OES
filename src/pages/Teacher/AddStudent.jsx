@@ -60,11 +60,11 @@ const AddStudent = () => {
   };
 
   return (
-    <div className="min-h-screen flex justify-center items-start px-4 py-10 bg-gray-100">
-      <div className="w-full max-w-xl bg-white p-6 rounded-xl shadow-lg border">
+    <div className="min-h-screen flex justify-center items-start px-4 py-10 bg-gray-100 w-full">
+      <div className="  bg-white p-6 rounded-xl shadow-lg border border-gray-400 max-w-5xl w-full">
 
         {/* Title */}
-        <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-6">
+        <h2 className="text-2xl md:text-3xl font-bold text-gray-500 text-center mb-6 ">
           Add Student to Subject
         </h2>
 
@@ -77,11 +77,11 @@ const AddStudent = () => {
         )}
 
         {/* Teacher Info */}
-        <div className="bg-gray-50 border p-3 rounded-lg mb-5">
-          <p className="text-gray-700 text-sm">
+        <div className="bg-gray-50 border border-gray-400 p-3 rounded-lg mb-5">
+          <p className="text-gray-500 text-sm">
             <span className="font-medium">Teacher:</span> {teacher.name}
           </p>
-          <p className="text-gray-700 text-sm">
+          <p className="text-gray-500 text-sm">
             <span className="font-medium">Teacher ID:</span> {teacher.id}
           </p>
         </div>
@@ -91,7 +91,7 @@ const AddStudent = () => {
 
           {/* Student Name */}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">
+            <label className="block text-gray-500 font-medium mb-1">
               Student Name <span className="text-red-500">*</span>
             </label>
             <input
@@ -99,7 +99,7 @@ const AddStudent = () => {
               name="studentName"
               value={formData.studentName}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg 
+              className="w-full px-4 py-3 border border-gray-400  rounded-lg 
                 focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="Enter student name"
             />
@@ -107,7 +107,7 @@ const AddStudent = () => {
 
           {/* Student Roll No */}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">
+            <label className="block text-gray-500 font-medium mb-1">
               Roll Number <span className="text-red-500">*</span>
             </label>
             <input
@@ -115,7 +115,7 @@ const AddStudent = () => {
               name="studentRoll"
               value={formData.studentRoll}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg 
+              className="w-full px-4 py-3 border border-gray-400  rounded-lg 
                 focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="Enter roll number"
             />
@@ -123,7 +123,7 @@ const AddStudent = () => {
 
           {/* Subject Dropdown */}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">
+            <label className="block text-gray-500 font-medium mb-1">
               Select Subject <span className="text-red-500">*</span>
             </label>
 
@@ -131,7 +131,7 @@ const AddStudent = () => {
               name="subjectId"
               value={formData.subjectId}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg bg-white 
+              className="w-full px-4 py-3 border border-gray-400 text-gray-500  rounded-lg bg-white 
                 focus:ring-2 focus:ring-blue-500 outline-none"
             >
               <option value="">Choose Subject</option>
@@ -150,8 +150,8 @@ const AddStudent = () => {
           {/* Submit */}
           <button
             type="submit"
-            className="w-full bg-green-600 text-white py-3 rounded-lg text-lg 
-            hover:bg-green-700 transition-all font-semibold shadow-md"
+            className="w-full bg-gray-600 text-white py-3 rounded-lg text-lg 
+            hover:bg-gray-700 transition-all font-semibold shadow-md"
           >
             Add Student
           </button>

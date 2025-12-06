@@ -66,10 +66,10 @@ const AddSubject = () => {
 
   return (
     <div className="min-h-screen w-full flex justify-center items-start py-10 px-4 bg-gray-100">
-      <div className="w-full max-w-xl bg-white shadow-lg rounded-xl p-6 border">
+      <div className="w-full max-w-5xl bg-white shadow-lg rounded-xl p-6 border border-gray-400">
 
         {/* Title */}
-        <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+        <h2 className="text-2xl md:text-3xl font-bold text-gray-500 mb-6 text-center">
           Add Subject (Teacher Dashboard)
         </h2>
 
@@ -86,17 +86,17 @@ const AddSubject = () => {
 
           {/* Teacher Info */}
           <div className="bg-gray-50 p-3 rounded-lg border">
-            <p className="text-gray-700 text-sm">
+            <p className="text-gray-500 text-sm">
               <span className="font-semibold">Teacher:</span> {teacher.name}
             </p>
-            <p className="text-gray-700 text-sm">
+            <p className="text-gray-500 text-sm">
               <span className="font-semibold">Teacher ID:</span> {teacher.id}
             </p>
           </div>
 
           {/* Subject Name */}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">
+            <label className="block text-gray-500 font-medium mb-1">
               Subject Name <span className="text-red-500">*</span>
             </label>
             <input
@@ -104,7 +104,7 @@ const AddSubject = () => {
               name="subjectName"
               value={formData.subjectName}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg text-gray-700
+              className="w-full px-4 py-3 border rounded-lg text-gray-500
                focus:ring-2 focus:ring-blue-500 focus:outline-none"
               placeholder="Enter subject name"
             />
@@ -120,7 +120,7 @@ const AddSubject = () => {
               name="subjectCode"
               value={formData.subjectCode}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg text-gray-700
+              className="w-full px-4 py-3 border rounded-lg text-gray-500
                 focus:ring-2 focus:ring-blue-500 focus:outline-none"
               placeholder="Enter subject code (optional)"
             />
@@ -128,14 +128,14 @@ const AddSubject = () => {
 
           {/* Department */}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">
+            <label className="block text-gray-500 font-medium mb-1">
               Department <span className="text-red-500">*</span>
             </label>
             <select
               name="department"
               value={formData.department}
               onChange={handleChange}
-              className="w-full px-4 py-3 border rounded-lg bg-white text-gray-700 
+              className="w-full px-4 py-3 border rounded-lg bg-white text-gray-500 
                 focus:ring-2 focus:ring-blue-500 focus:outline-none"
             >
               <option value="">Select Department</option>
@@ -150,8 +150,8 @@ const AddSubject = () => {
           {/* Submit Button */}
           <button
             type="submit"
-            className="w-full bg-blue-600 text-white py-3 rounded-lg text-lg
-            hover:bg-blue-700 transition-all font-semibold shadow-md"
+            className="w-full bg-gray-600 text-white py-3 rounded-lg text-lg
+            hover:bg-gray-700 transition-all font-semibold shadow-md"
           >
             Add Subject
           </button>
